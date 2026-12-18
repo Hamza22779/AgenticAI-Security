@@ -1,0 +1,6 @@
+claim,name,certainty,design,n_support,n_contra
+RC1,Configuration specificity,low,ED3,7,2
+RC2,Semantic-mediation gap,low,ED3 + adaptive,5,3
+RC3,Authority-execution decoupling,low,ED2 + ED3,10,4
+RC4,Persistence-stationarity trade-off,very low,ED2 over drift,3,0
+RC5,Capability-susceptibility (candidate),unresolved,ED4,2,0

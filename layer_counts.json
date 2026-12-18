@@ -1,0 +1,96 @@
+{
+ "n": {
+  "all": 1224,
+  "2020-2024": 43,
+  "2025": 264,
+  "2026": 917
+ },
+ "layers": {
+  "L1 Input fusion / prompt injection": {
+   "all": 131,
+   "2020-2024": 0,
+   "2025": 14,
+   "2026": 117
+  },
+  "L2 Planning and control flow": {
+   "all": 162,
+   "2020-2024": 2,
+   "2025": 28,
+   "2026": 132
+  },
+  "L3 Tools and protocols (MCP, A2A, APIs)": {
+   "all": 180,
+   "2020-2024": 1,
+   "2025": 19,
+   "2026": 160
+  },
+  "L4 Memory and retrieval": {
+   "all": 207,
+   "2020-2024": 3,
+   "2025": 40,
+   "2026": 164
+  },
+  "L5 Identity, credentials, delegation": {
+   "all": 327,
+   "2020-2024": 6,
+   "2025": 40,
+   "2026": 281
+  },
+  "L6 Execution isolation and runtime": {
+   "all": 171,
+   "2020-2024": 2,
+   "2025": 19,
+   "2026": 150
+  },
+  "L7 Multi-agent interaction": {
+   "all": 327,
+   "2020-2024": 4,
+   "2025": 63,
+   "2026": 260
+  },
+  "L8 Information flow and data protection": {
+   "all": 93,
+   "2020-2024": 1,
+   "2025": 17,
+   "2026": 75
+  },
+  "O1 Agents as attackers (offence)": {
+   "all": 73,
+   "2020-2024": 4,
+   "2025": 19,
+   "2026": 50
+  },
+  "O2 Agents as defenders (SOC, response)": {
+   "all": 210,
+   "2020-2024": 6,
+   "2025": 52,
+   "2026": 152
+  },
+  "E Evaluation and benchmarks": {
+   "all": 237,
+   "2020-2024": 3,
+   "2025": 33,
+   "2026": 201
+  },
+  "G Governance and assurance": {
+   "all": 498,
+   "2020-2024": 12,
+   "2025": 92,
+   "2026": 394
+  }
+ },
+ "rules": {
+  "L1 Input fusion / prompt injection": "prompt injection|indirect injection|jailbreak|instruction hierarch|injected instruction|adversarial prompt",
+  "L2 Planning and control flow": "\\bplann(er|ing)\\b|control[- ]flow|plan[- ]then[- ]execute|task drift|goal hijack|reasoning trace|chain[- ]of[- ]thought",
+  "L3 Tools and protocols (MCP, A2A, APIs)": "model context protocol|\\bmcp\\b|tool[- ](use|call|poison|invocation)|function[- ]call|\\ba2a\\b|agent[- ]to[- ]agent protocol|plugin|api call",
+  "L4 Memory and retrieval": "memory poison|\\bmemory\\b|retrieval[- ]augmented|\\brag\\b|vector (store|database)|knowledge base poison",
+  "L5 Identity, credentials, delegation": "identity|credential|delegat|authori[sz]ation|access control|least privilege|oauth|zero trust|\\btoken",
+  "L6 Execution isolation and runtime": "sandbox|isolation|trusted execution|\\btee\\b|container|runtime (monitor|enforcement|verification)|guardrail|reference monitor",
+  "L7 Multi-agent interaction": "multi[- ]agent|agent (swarm|collective|network)|inter[- ]agent|cascad",
+  "L8 Information flow and data protection": "information[- ]flow|data exfiltration|exfiltrat|privacy leak|taint|non[- ]?interference|data leakage",
+  "O1 Agents as attackers (offence)": "penetration test|pentest|exploit(ation)? generation|offensive|red[- ]team(ing)? agent|autonomous (attack|hacking)|capture[- ]the[- ]flag|\\bctf\\b|vulnerability exploitation",
+  "O2 Agents as defenders (SOC, response)": "security operations cent|\\bsoc\\b|incident response|threat hunting|intrusion detection|threat intelligence|vulnerability detection|malware",
+  "E Evaluation and benchmarks": "benchmark|red[- ]teaming|evaluation framework|attack success rate|testbed",
+  "G Governance and assurance": "governance|compliance|regulat|assurance|audit|accountab|risk management"
+ }
+}

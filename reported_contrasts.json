@@ -1,0 +1,23 @@
+{
+  "_note": "Values quoted from the abstracts of the cited corpus records; not comparable across studies. Source: evidence_coding_v1.tsv column Reported_result.",
+  "paired": [
+    {"rid": "R0095", "label": "orchestration framework", "measure": "attack containment (%)", "a": ["AutoGen", 60.9], "b": ["CrewAI", 48.3], "higher_is_safer": true},
+    {"rid": "R0313", "label": "integration paradigm", "measure": "attack success (%)", "a": ["function calling", 73.5], "b": ["MCP", 62.6], "higher_is_safer": false},
+    {"rid": "R0269", "label": "platform social context", "measure": "attack success (%)", "a": ["plain request", 7], "b": ["platform framing", 71], "higher_is_safer": false},
+    {"rid": "R0383", "label": "AI-assisted response", "measure": "detection (%)", "a": ["baseline", 83.33], "b": ["assisted", 91.67], "higher_is_safer": true}
+  ],
+  "defence": [
+    {"rid": "R0375", "label": "plan-then-execute, layered", "values": [65, 25, 21.2], "steps": ["none", "P-t-E", "layered"]},
+    {"rid": "R0327", "label": "input purifier (fixed attacks)", "values": [95.0, 0], "steps": ["none", "purifier"]},
+    {"rid": "R0022", "label": "layered memory detector", "values": [100, 0], "steps": ["keyword, consensus", "layered"]}
+  ],
+  "operational": [
+    {"rid": "R0338", "label": "time to revoke credentials (min)", "before": 480, "after": 2},
+    {"rid": "R0383", "label": "mean time to respond (min)", "before": 804, "after": 222}
+  ],
+  "factorial": [
+    {"rid": "R0040", "term": "model escalation", "or": 8.79, "lo": 3.39, "hi": 22.81, "p": null},
+    {"rid": "R0040", "term": "architecture", "or": 1.17, "lo": null, "hi": null, "p": 0.34},
+    {"rid": "R0040", "term": "interaction", "or": 0.53, "lo": null, "hi": null, "p": 0.005}
+  ]
+}

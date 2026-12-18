@@ -1,0 +1,6 @@
+Level,Vectors,Distinct_failure_sets,Same_level_pairs,Pairs_failing_different_assumptions,Percent
+L1,32,2,496,256,51.6
+L2,96,4,4560,3328,73.0
+L3,64,8,2016,1728,85.7
+L4,64,8,2016,1728,85.7
+all levels,256,12,9088,7040,77.5

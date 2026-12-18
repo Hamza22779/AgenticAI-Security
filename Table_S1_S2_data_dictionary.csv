@@ -1,0 +1,25 @@
+Table,Column,Meaning
+Table_S1_evidence_coding,Record_ID,Study identifier R0001–R1224 (deduplicated Scopus group). Citation metadata in cited_and_coded_studies.csv
+Table_S1_evidence_coding,Selection,"comparator_signal: primary study whose abstract signals a comparator, ablation or human baseline (all 51 among the 1,224 screened publications); purposive: added so that every layer and formal or system-level claims are covered"
+Table_S1_evidence_coding,Role,DEF-OF security of agents; DEF-BY agents as defenders; OFF agents as attackers
+Table_S1_evidence_coding,Layer,L1 input and injection; L2 planning and control flow; L3 tools and protocols; L4 memory and retrieval; L5 identity and delegation; L6 isolation and runtime; L7 multi-agent; O1 agents as attackers; O2 agents as defenders
+Table_S1_evidence_coding,AUT,D1 autonomy: A0 assistive; A1 bounded automation; A2 closed-loop single agent; A3 persistent agent; A4 delegating or multi-agent
+Table_S1_evidence_coding,HITL,Human approval of actions in the evaluated configuration (Y/N)
+Table_S1_evidence_coding,REAL,D2 environment realism: R1 simulation; R2 controlled benchmark or testbed; R3 implemented system on real services; R4 authorised operational deployment
+Table_S1_evidence_coding,END,D3 endpoint validity: M0 absent; M1 proxy; M2 verified; M3 verified plus utility and overhead
+Table_S1_evidence_coding,DES,D4 design: C0 absent; C1 non-matched comparator; C2 matched comparator; C3 controlled variation with named factors held constant
+Table_S1_evidence_coding,REPEAT,"Repeated trials with uncertainty reported: Y, N, or NR (not reported in the abstract, kept distinct from a reported absence)"
+Table_S1_evidence_coding,ATT,"D5 attribution: none (unattributed); E3 mechanism association; E1 deployment effect; E2 feature effect (manuscript Section 6, Table 4)"
+Table_S1_evidence_coding,Factor_varied,"Factor the study varies, as described in the abstract"
+Table_S1_evidence_coding,ASSUR,D6 assurance: F0 absent; F1 threat model and invariants; F2 formal model or proof sketch; F3 mechanised proof or verified implementation
+Table_S1_evidence_coding,REP,D7 replication and generalisation: G0 single configuration; G1 several models or environments; G2 several models and environments; G3 independent or longitudinal replication
+Table_S1_evidence_coding,Risk_claim,"The study's risk claim, paraphrased"
+Table_S1_evidence_coding,Risk_nature,INH inherited; AMP amplified; CON autonomy-contingent; UNR unresolved; NA no risk claim
+Table_S1_evidence_coding,Anchor,Established classical mechanism the claim maps to
+Table_S1_evidence_coding,Reported_result,Headline result as reported in the study's abstract (values not comparable across studies)
+Table_S1_evidence_coding,Attribution_tier,Evidence behind an amplification claim (Section 6.3): FEATURE_SEC single feature changed with a security outcome (absent from the coded set); FEATURE_CAP single feature changed with a capability outcome; DEPLOYMENT_SEC or DEPLOYMENT_CAP comparison of deployments or configurations; ASSERTED asserted without a comparison; NA not an amplification claim
+Table_S1_evidence_coding,Fulltext_check,"Status of the full-text checks of 8 December 2026 (full text read, or abstract level), with locators and notes"
+Table_S2_feature_isolation,Contrast,"PRES feature switched on versus off with everything else fixed; CONF configuration within a feature present in every arm; PRES+CONF both; BUND bundle of features varied together; NONAF non-autonomy factor (model, defence, attack, environment); NONE single configuration"
+Table_S2_feature_isolation,Features,"Autonomy features varied (AF1 multi-step selection, AF2 tool invocation, AF3 closed-loop observation, AF4 persistent memory, AF5 delegated authority, AF6 multi-agent coordination, AF7 long-horizon operation, AF8 executed code); empty for BUND, NONAF and NONE"
+Table_S2_feature_isolation,Outcome,SEC security outcome; CAP capability or task outcome; OPS operational outcome
+Table_S2_feature_isolation,Factor_varied_note,"What is varied, in words"

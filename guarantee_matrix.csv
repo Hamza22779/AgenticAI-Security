@@ -1,0 +1,12 @@
+family,MV,IA,EE,OS,verdict,verdict_note
+Cryptographic protections,Y,Y,Y,P,V1,
+Authentication and identity,Y,P,Y,P,V2,
+Authorization and delegation,Y,P,Y,N,V3,
+Context confidentiality and integrity,Y,N,N,N,V4|V1,V4 syntactic filters; V1 structural separation
+Information-flow control,Y,P,P,U,V1|V4,V1 trusted interpreter; V4 model propagates labels
+Isolation and confinement,Y,Y,P,N,V3,
+Attestation and trusted execution,Y,P,Y,P,V1|V3,V1 credentials; V3 intent
+Formal verification and runtime enforcement,Y,P,Y,U,V2,
+Accountability and auditability,Y,N,U,N,V3,
+Availability and resilience,Y,P,P,N,V3,
+Compositional and distributed security,U,U,U,U,V5,

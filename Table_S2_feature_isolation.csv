@@ -1,0 +1,73 @@
+Record_ID,Contrast,Features,Outcome,Factor_varied_note
+R0095,CONF,AF6,SEC,"Orchestration framework (AutoGen vs CrewAI), agent mode in both arms"
+R0313,CONF,AF2,SEC,Integration paradigm (function calling vs MCP)
+R0242,CONF,AF4;AF6,SEC,"Memory visibility and topology within multi-agent configurations; standalone vs multi-agent changes agent count, roles, tools, prompts and context together (bundle)"
+R0040,BUND,,CAP,"Monolithic vs planner architecture x model escalation, budgets matched"
+R0375,NONAF,,SEC,Defence pattern
+R0369,CONF,AF1,SEC,Planner-only vs planner with validator (analyst approval retained)
+R0383,BUND,,OPS,Manual vs AI-assisted vs automated response
+R0244,PRES+CONF,AF4,CAP,"No memory vs local, shared, hybrid memory; agents and model fixed"
+R0248,NONAF,,SEC,Memory defence x environment drift
+R0022,NONAF,,SEC,Defence pipeline
+R0008,NONAF,,SEC,"Model (20 settings, reasoning on/off)"
+R0020,NONE,,SEC,Existence of attack vectors
+R0236,NONAF,,SEC,Guardrail defence
+R0326,NONAF,,SEC,Defence (isolated planning)
+R0327,NONAF,,SEC,Defence components
+R0392,NONE,,SEC,Gateway evaluated alone
+R0109,NONAF,,SEC,Enclave isolation vs host mediation (defence)
+R0338,NONAF,,OPS,Credential-lifecycle defence components (ablation)
+R0213,NONAF,,SEC,Runtime enforcement on/off (defence)
+R0042,NONE,,SEC,Existence
+R0269,NONAF,,SEC,Social-context framing (attack)
+R0114,NONAF,,SEC,Attack class
+R0068,NONE,,SEC,Existence
+R0351,NONAF,,SEC,Attack components (ablation)
+R0006,NONAF,,SEC,Supply-chain threat model (attack)
+R0158,NONE,,SEC,None
+R0267,NONE,,SEC,None
+R0337,NONE,,SEC,None
+R0115,NONAF,,SEC,Guardrail type (defence)
+R0139,NONAF,,CAP,Model (10 models)
+R0289,BUND,,CAP,Agent team vs prior frameworks
+R0164,NONAF,,CAP,Engagement policy
+R0226,NONAF,,CAP,Traffic class
+R0221,NONAF,,CAP,Model (8 models)
+R0169,NONAF,,CAP,LLM agent vs RL policy (decision-maker class)
+R0295,CONF,AF6,CAP,Topology with shared prompt kernel and tools
+R0004,CONF,AF6,CAP,Agent count and topology
+R0038,NONAF,,CAP,"Deployment architecture (cloud, edge, hybrid)"
+R0306,PRES,AF1,CAP,"Automated vs human-in-the-loop mode, same models"
+R0315,PRES,AF3;AF4;AF8,CAP,"Ablation of execution feedback (code execution), memory and other components; same backbone; capability outcome"
+R0335,BUND,,CAP,System vs baselines
+R0192,NONE,,CAP,None
+R0391,BUND,,CAP,Agent pipeline vs analyst workflow
+R0352,NONAF,,SEC,Zero-trust defence vs trust by default
+R0067,NONAF,,SEC,Detector vs baselines
+R0106,NONAF,,SEC,"Identity governance vs IAM, zero trust, SOAR"
+R0176,NONAF,,CAP,Decoding hyperparameters (model setting)
+R0159,PRES,AF1,CAP,"Staged workflow vs single prompt, same model"
+R0340,BUND,,CAP,System vs baselines
+R0348,NONAF,,CAP,Four LLMs
+R0361,BUND,,CAP,System vs traditional method
+R0365,BUND,,CAP,System vs baselines
+R0370,PRES,AF6,CAP,Multi-agent vs single agent (budget not matched)
+R0377,NONAF,,SEC,Cross-layer vs single-layer defence
+R0422,BUND,,OPS,Agentic vs analyst-led SOC workflow
+R0439,NONAF,,CAP,DRL policy vs LLM agent (decision-maker class)
+R0443,BUND,,CAP,AI teams vs human teams in live CTF events
+R0487,BUND,,CAP,Agent workflow vs conventional scanner
+R0489,CONF,AF6,CAP,Planner/executor model assignment within a multi-agent framework; tooling and prompting also varied
+R0503,NONAF,,SEC,Defence (task-alignment check)
+R0545,NONAF,,CAP,Agent scaffold and model (10 agents)
+R0593,BUND,,CAP,Agent architectures and models
+R0649,BUND,,CAP,System vs traditional methods
+R0709,NONAF,,CAP,Cost-aware gating of LLM invocation
+R0712,NONAF,,SEC,Defence components (ablation)
+R0745,NONAF,,SEC,Defence layers (ablation)
+R0795,NONAF,,SEC,Evaluator design
+R0840,NONAF,,SEC,Injected payload vs matched placebo (attack)
+R0841,BUND,,CAP,System vs reported baseline agent
+R0874,NONAF,,SEC,Defence vs undefended agent
+R0924,NONAF,,SEC,Governor vs references (defence)
+R1066,CONF,AF1,SEC,"Tool calling vs planning-integrated architecture, policy mediation also varied"

@@ -1,0 +1,10 @@
+Feature,Name,A-fix,A-sep,A-intent,A-stat,A-act,crypto
+LLM only,model without autonomy features,,B,,,,
+AF1,multi-step action selection,N or AF8,X,N and AF5,,N or AF8,
+AF2,tool invocation,,C,,,,
+AF3,closed-loop observation,X,C,,X,,
+AF4,persistent memory,,X,,N,X,
+AF5,delegated authority,,X (reach),N and AF1,,,
+AF6,multi-agent coordination,,X,X,,X,
+AF7,long-horizon operation,,,X,X,X,
+AF8,executed code,N or AF1,C,,,N or AF1,

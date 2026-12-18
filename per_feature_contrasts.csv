@@ -1,0 +1,49 @@
+Feature,Name,Outcome,Contrast,Studies,Record_IDs
+AF1,multi-step action selection,SEC,PRES,0,
+AF1,multi-step action selection,SEC,CONF,2,R0369; R1066
+AF1,multi-step action selection,CAP,PRES,2,R0159; R0306
+AF1,multi-step action selection,CAP,CONF,0,
+AF1,multi-step action selection,OPS,PRES,0,
+AF1,multi-step action selection,OPS,CONF,0,
+AF2,tool invocation,SEC,PRES,0,
+AF2,tool invocation,SEC,CONF,1,R0313
+AF2,tool invocation,CAP,PRES,0,
+AF2,tool invocation,CAP,CONF,0,
+AF2,tool invocation,OPS,PRES,0,
+AF2,tool invocation,OPS,CONF,0,
+AF3,closed-loop observation,SEC,PRES,0,
+AF3,closed-loop observation,SEC,CONF,0,
+AF3,closed-loop observation,CAP,PRES,1,R0315
+AF3,closed-loop observation,CAP,CONF,0,
+AF3,closed-loop observation,OPS,PRES,0,
+AF3,closed-loop observation,OPS,CONF,0,
+AF4,persistent memory,SEC,PRES,0,
+AF4,persistent memory,SEC,CONF,1,R0242
+AF4,persistent memory,CAP,PRES,2,R0244; R0315
+AF4,persistent memory,CAP,CONF,1,R0244
+AF4,persistent memory,OPS,PRES,0,
+AF4,persistent memory,OPS,CONF,0,
+AF5,delegated authority,SEC,PRES,0,
+AF5,delegated authority,SEC,CONF,0,
+AF5,delegated authority,CAP,PRES,0,
+AF5,delegated authority,CAP,CONF,0,
+AF5,delegated authority,OPS,PRES,0,
+AF5,delegated authority,OPS,CONF,0,
+AF6,multi-agent coordination,SEC,PRES,0,
+AF6,multi-agent coordination,SEC,CONF,2,R0095; R0242
+AF6,multi-agent coordination,CAP,PRES,1,R0370
+AF6,multi-agent coordination,CAP,CONF,3,R0004; R0295; R0489
+AF6,multi-agent coordination,OPS,PRES,0,
+AF6,multi-agent coordination,OPS,CONF,0,
+AF7,long-horizon operation,SEC,PRES,0,
+AF7,long-horizon operation,SEC,CONF,0,
+AF7,long-horizon operation,CAP,PRES,0,
+AF7,long-horizon operation,CAP,CONF,0,
+AF7,long-horizon operation,OPS,PRES,0,
+AF7,long-horizon operation,OPS,CONF,0,
+AF8,executed code,SEC,PRES,0,
+AF8,executed code,SEC,CONF,0,
+AF8,executed code,CAP,PRES,1,R0315
+AF8,executed code,CAP,CONF,0,
+AF8,executed code,OPS,PRES,0,
+AF8,executed code,OPS,CONF,0,

@@ -1,0 +1,5 @@
+# Tested with Python 3.13 on Linux. Figures also need the Liberation Serif font (metric-compatible with Times New Roman),
+# e.g. `apt install fonts-liberation`, or Times New Roman substituted on Windows/macOS (text widths may then differ slightly).
+matplotlib>=3.8
+numpy>=1.26
+openpyxl>=3.1

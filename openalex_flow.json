@@ -1,0 +1,37 @@
+{
+ "_note": "Supplementary OpenAlex search, run 7 December 2026; aggregate counts of the staged record set and of the blind validation sample.",
+ "searches": 7,
+ "hits": 8731,
+ "unique": 6993,
+ "removed": {
+  "DUP_SCOPUS": 910,
+  "DUP_OA": 85,
+  "X_TYPE": 1031,
+  "X_NOABSTRACT": 696,
+  "X_LANG": 68
+ },
+ "screened": 4203,
+ "scopus_records_found": 865,
+ "scopus_total": 1224,
+ "classifier": {
+  "retain_candidate": 3368,
+  "exclude": 835,
+  "cv_auc": 0.8674,
+  "threshold": 0.3037
+ },
+ "validation": {
+  "n": 300,
+  "RETAIN_PRIMARY": 83,
+  "RETAIN_SECONDARY": 57,
+  "RETAIN_CONTEXT": 53,
+  "EXCLUDE_PROPOSED": 107,
+  "sensitivity": 0.9786,
+  "specificity": 0.3688,
+  "auc": 0.8818
+ },
+ "estimated_eligible": 1961,
+ "estimated_eligible_ci": [
+  1727,
+  2199
+ ]
+}

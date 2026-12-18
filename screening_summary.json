@@ -1,0 +1,12 @@
+{
+  "total_records": 1224,
+  "screened": 1224,
+  "pending": 0,
+  "decisions": {
+    "RETAIN_PRIMARY": 478,
+    "EXCLUDE_PROPOSED": 468,
+    "RETAIN_CONTEXT": 139,
+    "UNSURE": 30,
+    "RETAIN_SECONDARY": 109
+  }
+}

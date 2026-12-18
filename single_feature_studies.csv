@@ -1,0 +1,14 @@
+Record_ID,Contrast,Features,Outcome,Factor_varied_note
+R0095,CONF,AF6,SEC,"Orchestration framework (AutoGen vs CrewAI), agent mode in both arms"
+R0313,CONF,AF2,SEC,Integration paradigm (function calling vs MCP)
+R0242,CONF,AF4;AF6,SEC,"Memory visibility and topology within multi-agent configurations; standalone vs multi-agent changes agent count, roles, tools, prompts and context together (bundle)"
+R0369,CONF,AF1,SEC,Planner-only vs planner with validator (analyst approval retained)
+R0244,PRES+CONF,AF4,CAP,"No memory vs local, shared, hybrid memory; agents and model fixed"
+R0295,CONF,AF6,CAP,Topology with shared prompt kernel and tools
+R0004,CONF,AF6,CAP,Agent count and topology
+R0306,PRES,AF1,CAP,"Automated vs human-in-the-loop mode, same models"
+R0315,PRES,AF3;AF4;AF8,CAP,"Ablation of execution feedback (code execution), memory and other components; same backbone; capability outcome"
+R0159,PRES,AF1,CAP,"Staged workflow vs single prompt, same model"
+R0370,PRES,AF6,CAP,Multi-agent vs single agent (budget not matched)
+R0489,CONF,AF6,CAP,Planner/executor model assignment within a multi-agent framework; tooling and prompting also varied
+R1066,CONF,AF1,SEC,"Tool calling vs planning-integrated architecture, policy mediation also varied"

@@ -1,0 +1,8 @@
+gate,name,status,evidence
+1,Formal specification,partial,one proof sketch; no mechanised proof
+2,Component verification,partial,four components tested separately
+3,Controlled system evaluation,not met,none for a separated design
+4,Autonomy-comparative,not met,four autonomy contrasts; none budget matched
+5,Persistent and distributed,not met,one drift study; one delegation study
+6,Independent replication,not met,one study at G3
+7,Lifecycle and operation,not met,one operational study (traffic detection)

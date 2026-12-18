@@ -1,0 +1,24 @@
+Feature,Assumption,Assumption_meaning,Relation
+LLM only,A-sep,data cannot become instructions,B
+AF1,A-fix,the program is fixed before it runs,N or AF8
+AF1,A-sep,data cannot become instructions,X
+AF1,A-intent,the requester's intent is known,N and AF5
+AF1,A-act,actions are individually meaningful,N or AF8
+AF2,A-sep,data cannot become instructions,C
+AF3,A-fix,the program is fixed before it runs,X
+AF3,A-sep,data cannot become instructions,C
+AF3,A-stat,ground truth is stationary,X
+AF4,A-sep,data cannot become instructions,X
+AF4,A-stat,ground truth is stationary,N
+AF4,A-act,actions are individually meaningful,X
+AF5,A-sep,data cannot become instructions,X (reach)
+AF5,A-intent,the requester's intent is known,N and AF1
+AF6,A-sep,data cannot become instructions,X
+AF6,A-intent,the requester's intent is known,X
+AF6,A-act,actions are individually meaningful,X
+AF7,A-intent,the requester's intent is known,X
+AF7,A-stat,ground truth is stationary,X
+AF7,A-act,actions are individually meaningful,X
+AF8,A-fix,the program is fixed before it runs,N or AF1
+AF8,A-sep,data cannot become instructions,C
+AF8,A-act,actions are individually meaningful,N or AF1

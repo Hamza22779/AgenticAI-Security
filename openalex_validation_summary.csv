@@ -1,0 +1,16 @@
+Quantity,Value
+Records screened by the classifier,4203
+Validation sample,300
+Eligible in sample (primary + secondary),140
+Eligible share (95% Wilson CI),0.4667 (0.411-0.523)
+Estimated eligible records (95% CI),1961 (1727-2199)
+TP / FN / FP / TN,137 / 3 / 101 / 59
+Sensitivity (95% CI),0.9786 (0.939-0.993)
+Specificity (95% CI),0.3688 (0.298-0.446)
+Eligible records signalling a comparator,11 of 140 (7.9%)
+Reference label,AI-assisted screener (the same screener that labelled the Scopus training data)
+"Cohen's kappa, classifier versus reference label",0.33
+"Eligible records missed by the classifier, by type",RETAIN_SECONDARY; RETAIN_SECONDARY; RETAIN_SECONDARY
+"Primary studies signalling a comparator, OpenAlex sample (95% CI)","11 of 83 (13.3%, 7.6-22.2)"
+"Primary studies signalling a comparator, Scopus (95% CI)","51 of 478 (10.7%, 8.2-13.8)"
+Implied comparator-signalling primary records among the new records (95% CI),154 (87-271)

@@ -1,0 +1,133 @@
+{
+ "summary": {
+  "raw_occurrences": 1598,
+  "distinct_eids": 1229,
+  "within_file_duplicate_eids": 0,
+  "eid_doi_groups": 1224,
+  "duplicate_occurrences": 374,
+  "doi_merged_groups": 5,
+  "eids_with_conflicting_doi": 0,
+  "malformed_dois": [],
+  "groups_with_identical_normalized_title_but_different_ids": 3,
+  "fuzzy_title_pairs_ge_0_85": 3
+ },
+ "sequential_new_groups": {
+  "S1": 667,
+  "S2": 11,
+  "S3": 164,
+  "S4": 71,
+  "S5": 272,
+  "S6": 36,
+  "S2a": 3
+ },
+ "single_search_only_groups": {
+  "S1": 456,
+  "S2": 10,
+  "S3": 120,
+  "S4": 54,
+  "S5": 243,
+  "S6": 36,
+  "S2a": 3
+ },
+ "n_retraction_keyword": 3,
+ "n_conference_review_containers": 75,
+ "descriptives_on_group_representatives": {
+  "year": {
+   "2020": 3,
+   "2021": 4,
+   "2022": 2,
+   "2023": 7,
+   "2024": 27,
+   "2025": 264,
+   "2026": 917
+  },
+  "document_type": {
+   "Conference paper": 669,
+   "Article": 345,
+   "Conference review": 75,
+   "Review": 56,
+   "Book chapter": 53,
+   "Book": 16,
+   "Editorial": 4,
+   "Note": 3,
+   "Retracted": 2,
+   "Erratum": 1
+  },
+  "publication_stage": {
+   "Final": 1186,
+   "Article in press": 38
+  },
+  "language": {
+   "English": 1221,
+   "German": 1,
+   "Chinese": 1,
+   "Russian": 1
+  },
+  "top_sources": {
+   "Lecture Notes in Networks and Systems": 34,
+   "Lecture Notes in Computer Science": 27,
+   "Proceedings of Machine Learning Research": 24,
+   "IEEE Access": 21,
+   "Applied Sciences (Switzerland)": 17,
+   "CEUR Workshop Proceedings": 16,
+   "2026 IEEE 5th International Conference on AI in Cybersecurity, ICAIC 2026": 12,
+   "IEEE Transactions on Network Science and Engineering": 12,
+   "Electronics (Switzerland)": 11,
+   "Communications in Computer and Information Science": 11,
+   "2026 International Conference on Cybersecurity and AI-Based Systems, Cyber-AI 2026": 11,
+   "IEEE Transactions on Cognitive Communications and Networking": 11,
+   "Information (Switzerland)": 10,
+   "Computers": 10,
+   "IEEE Internet of Things Journal": 10,
+   "Proceedings of the ACM Conference on AI and Agentic Systems, CAIS 2026": 9,
+   "Proceedings - 2026 Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering, ASE 2026": 8,
+   "Future Internet": 8,
+   "Conference Proceedings - IEEE SOUTHEASTCON": 8,
+   "Proceedings - 2026 IEEE 50th Annual Computers, Software, and Applications Conference, COMPSAC 2026": 8,
+   "2026 International Conference on Cybersecurity, Digital Forensics, and AI Applications, ICCSDFAI 2026": 8,
+   "2026 Silicon Valley Cybersecurity Conference, SVCC 2026": 7,
+   "Proceedings of the Annual Meeting of the Association for Computational Linguistics": 7,
+   "Proceedings of the IEEE International Conference on Big Data, BigData": 7,
+   "Proceedings of the AAAI Conference on Artificial Intelligence": 6
+  },
+  "publisher_top": {
+   "Institute of Electrical and Electronics Engineers Inc.": 534,
+   "Springer Science and Business Media Deutschland GmbH": 95,
+   "Multidisciplinary Digital Publishing Institute (MDPI)": 93,
+   "Association for Computing Machinery, Inc": 70,
+   "IEEE Computer Society": 27,
+   "ML Research Press": 24,
+   "Elsevier B.V.": 23,
+   "Elsevier Ltd": 23,
+   "Association for Computing Machinery": 17,
+   "CEUR-WS": 16,
+   "Association for Computational Linguistics (ACL)": 16,
+   "Frontiers Media SA": 16,
+   "Springer Nature": 15,
+   "CRC Press": 14,
+   "Springer": 13
+  },
+  "doi_prefix_top": {
+   "10.1109": 528,
+   "(none)": 137,
+   "10.1007": 111,
+   "10.3390": 94,
+   "10.1145": 81,
+   "10.1016": 59,
+   "10.4018": 17,
+   "10.3389": 17,
+   "10.1201": 16,
+   "10.1002": 13,
+   "10.18653": 11,
+   "10.5220": 10,
+   "10.1080": 9,
+   "10.1177": 7,
+   "10.1609": 6,
+   "10.69554": 5,
+   "10.1108": 5,
+   "10.48009": 5,
+   "10.1038": 4,
+   "10.65109": 4
+  }
+ }
+}

@@ -1,0 +1,25 @@
+Group,Category,Records
+Title and abstract decision,RETAIN_PRIMARY,478
+Title and abstract decision,EXCLUDE_PROPOSED,468
+Title and abstract decision,RETAIN_CONTEXT,139
+Title and abstract decision,RETAIN_SECONDARY,109
+Title and abstract decision,UNSURE,30
+Exclusion reason,E2,196
+Exclusion reason,E1,172
+Exclusion reason,E5,76
+Exclusion reason,E8,21
+Exclusion reason,E6,3
+Agent role,NA,488
+Agent role,PROT,372
+Agent role,DEF,267
+Agent role,ADV,73
+Agent role,MIX,24
+Evidence type,SYS,399
+Evidence type,EMP,351
+Evidence type,CONC,257
+Evidence type,REV,105
+Evidence type,NA,85
+Evidence type,FORM,27
+Comparator signal (primary studies),U,400
+Comparator signal (primary studies),Y,51
+Comparator signal (primary studies),N,27
